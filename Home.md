@@ -1,4 +1,14 @@
 Plan aplikacji „Reservation”
+
+Aplikacja łączy zlecenia przewozów z ich odbiorcami
+
+v1 - In Memory collections
+* [ ] api dla podróżników
+* [ ] api dla przewoźników
+* [ ] api dla przygotowanych zleceń
+
+Skills:
+Spring REST api
 V. 01 CRUD
 - Spring
 - Postman
