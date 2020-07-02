@@ -5,7 +5,10 @@ Aplikacja łączy zlecenia przewozów z ich odbiorcami
 v1 - In Memory collections
 * [ ] api dla podróżników
 * [ ] api dla przewoźników
-* [ ] api dla przygotowanych zleceń
+* [ ] podgląd zleceń w trakcie przygotowania wyjazdów
+* [ ] plan podróżny na aktualny miesiąc
+* [ ] historia wykonanych zleceń
+
 
 Skills:
 Spring REST api
