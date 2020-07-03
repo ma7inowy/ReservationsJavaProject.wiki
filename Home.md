@@ -8,6 +8,9 @@ v1 - In Memory collections
 * [ ] podgląd zleceń w trakcie przygotowania wyjazdów
 * [ ] plan podróżny na aktualny miesiąc
 * [ ] historia wykonanych zleceń
+* [ ] zasilanie salda podróżników
+* [ ] rezerwacja miejsca bazująca na wysokości wpłaconej kwoty
+* [ ] opłata rezerwacyjna
 
 
 Skills:
