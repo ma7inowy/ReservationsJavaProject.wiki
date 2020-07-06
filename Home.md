@@ -10,7 +10,7 @@ v1 - In Memory collections
 * [ ] historia wykonanych zleceń
 * [ ] zasilanie salda podróżników
 * [ ] rezerwacja miejsca bazująca na wysokości wpłaconej kwoty
-* [ ] opłata rezerwacyjna
+* [ ] opłata rezerwacyjna, zwracana w wysokości 90% w przypadku anulowania 2 tyg przed transportem, 50% w krótszym terminie
 
 
 Skills:
