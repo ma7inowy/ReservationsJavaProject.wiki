@@ -9,7 +9,7 @@ v1 - In Memory collections
 * [ ] plan podróżny na aktualny miesiąc
 * [ ] historia wykonanych zleceń
 * [ ] zasilanie salda podróżników
-* [ ] rezerwacja miejsca bazująca na wysokości wpłaconej kwoty
+* [ ] rezerwacja miejsca bazująca na wysokości wpłaconej kwoty (pierwszeństwo otrzymują osoby o wyższych wpłatach). "Aukcja" jest możliwa tylko do 2 tyg przed wyjazdem, potem można tylko wykupić wolne miejsca
 * [ ] opłata rezerwacyjna, zwracana w wysokości 90% w przypadku anulowania 2 tyg przed transportem, 50% w krótszym terminie
 
 
